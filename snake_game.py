@@ -8,8 +8,8 @@ import random
 import tkinter as tk
 
 # --- Easy-to-edit game settings ---
-GRID_WIDTH = 25        # Number of columns on the board
-GRID_HEIGHT = 25       # Number of rows on the board
+GRID_WIDTH = 20        # Number of columns on the board
+GRID_HEIGHT = 20       # Number of rows on the board
 CELL_SIZE = 26         # Pixel size of each square
 SPEED_MS = 160         # Time between moves in milliseconds (higher = easier/slower)
 WRAP_WALLS = True      # True: pass through walls (easy mode), False: classic walls
