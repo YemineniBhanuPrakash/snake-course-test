@@ -43,8 +43,8 @@ A simple, beginner-friendly Snake game built with Python's built-in `tkinter` li
 Open [snake_game.py](snake_game.py) and edit the settings near the top of the file:
 
 ```python
-GRID_WIDTH = 20        # Board width in squares
-GRID_HEIGHT = 20       # Board height in squares
+GRID_WIDTH = 25        # Board width in squares
+GRID_HEIGHT = 25       # Board height in squares
 CELL_SIZE = 26         # Size of each square in pixels
 SPEED_MS = 160         # Higher = slower/easier, lower = faster/harder
 WRAP_WALLS = True      # Set to False for classic solid walls
